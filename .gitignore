@@ -1,0 +1,61 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter & Colab checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# Dataset & raw/processed images (never push heavy datasets to GitHub)
+data/
+dataset/
+datasets/
+tiles/
+masks/
+test_images/
+outputs/
+*.zip
+*.tar
+*.tar.gz
+
+# Model weights & checkpoints (large binary files)
+*.pth
+*.pt
+*.onnx
+*.h5
+*.ckpt
+weights/
+checkpoints/
+
+# Streamlit & logs
+.streamlit/secrets.toml
+*.log
+wandb/
+
+# Environment variables & API keys
+.env
+.env.*
+
+# IDE & OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+ML-M1_road_tiles/
+__pycache__/
+.vscode/
+*.pth
